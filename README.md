@@ -12,4 +12,3 @@ A Python-based Desktop Application for the Visually Impaired. This system will f
 - gTTS API
 - SpeechRecognition
 - SMTP
-- Coingecko API
